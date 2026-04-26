@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "description": "Public calibration constants for the demonstration model. These match the population structure documented in Lerer (2026, Zenodo Z10). Internal calibration parameters of the canonical SNMS engine are not exposed.",
+    "source_paper": "Lerer (2026), Zenodo DOI 10.5281/zenodo.19010941",
+    "target_jurisdiction": "Argentina",
+    "target_cli": 0.89
+  },
+
+  "population": {
+    "total_agents": 816,
+    "by_type": {
+      "constitutional_court_justice": 5,
+      "governing_legislator": 130,
+      "opposition_legislator": 127,
+      "labor_confederation": 3,
+      "regulated_firm": 50,
+      "citizen": 500,
+      "regulator": 1
+    }
+  },
+
+  "lockin_distribution_demo": {
+    "_note": "Illustrative values for demonstration. The full empirical calibration is part of ongoing research and not released in this repository.",
+    "constitutional_court_justice": {"mean": 0.65, "sd": 0.15},
+    "governing_legislator":         {"mean": 0.65, "sd": 0.15},
+    "opposition_legislator":        {"mean": 0.55, "sd": 0.20},
+    "labor_confederation":          {"mean": 0.75, "sd": 0.10},
+    "regulated_firm":               {"mean": 0.60, "sd": 0.25},
+    "citizen":                      {"mean": 0.20, "sd": 0.20},
+    "regulator":                    {"mean": 0.50, "sd": 0.10}
+  },
+
+  "rotated_dirigent_lockin": {
+    "_note": "Lock-in distribution under Condition 3 dirigent rotation, simulating cohort effect.",
+    "mean": 0.20,
+    "sd": 0.10
+  },
+
+  "transfer_parameters_demo": {
+    "_note": "Behavioral transfer coefficients calibrated to lower bound of Luo et al. (2026) reported range.",
+    "median_transfer_high_interaction": 0.067,
+    "interaction_threshold": 5
+  },
+
+  "simulation": {
+    "rounds": 100,
+    "seeds": 5,
+    "reform_introduction_round": 5,
+    "steady_state_window": [80, 100]
+  },
+
+  "thresholds": {
+    "h1_max_adoption_steady_state": 0.25,
+    "h2_min_adoption_early": 0.25,
+    "h2_max_adoption_steady_state": 0.40,
+    "h3_min_adoption_steady_state": 0.60,
+    "h3_min_cli_reduction": 0.15
+  }
+}
